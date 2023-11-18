@@ -1,0 +1,12 @@
+https://linuxhint.com/install-docker-compose-ubuntu-22-04/
+
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
+
+
+https://cloudinfrastructureservices.co.uk/install-wordpress-with-docker-compose/---used
+
+14-09-2023
+-----------------
+https://github.com/vilasvarghese/graalvm/blob/main/installation/Notes.txt
+
+https://github.com/vilasvarghese/policy/blob/main/pom.xml

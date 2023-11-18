@@ -1,0 +1,109 @@
+<div class="estate-form">
+<div class="form-row">
+<div class="col-one"><label>Who are you ?</label></div>
+<div class="col-two">[radio whoareyou use_label_element default:1 "Developer" "Landlord"]</div>
+</div>
+<div class="seperate"></div>
+<h5>CONTACT DETAILS</h5>
+ 
+
+<div class="form-row">
+<div class="col-one"><label class="field-name">Name <span class="star">*</span> </label>[text name class:name-field]</div>
+<div class="col-two"><label class="field-name">Email Address <span class="star">*</span></label>[email email-address class:email-field]</div>
+</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one tele-field"><label class="field-name">Telephone</label>[tel telephone class:telephone-field]</div>
+<div class="col-two"><label class="field-name">Mobile</label>[tel mobile]</div>
+</div>
+
+
+
+<div class="form-row top">
+<label class="field-address">Address</label>[textarea address id:address-field]</div>
+</div>
+<div class="seperate"></div>
+
+<div class="form-row">
+<h5>PROPERTY BEING OFFERED<h5>
+</div>
+<div class="form-row"> <h5>PLOT</h5> </div>
+</div>
+
+
+<div class="form-row">
+<div class="col-one"><label class="field-name">Plot size</label>[text plot-size]</div>
+<div class="col-two"><label class="field-name">Dimensions</label>[text dimensions]</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Frontage</label>[text frontage]</div>
+<div class="col-two"><label class="field-name">Width of the road in the front</label>[text dimensions]</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Width of the side roads</label>[text width-text-side-roads]</div>
+<div class="col-two"><label class="field-name">Floor Plate(s.q.feet)Carpet</label>[text floor-plate-carpet]</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Address</label>[text plot-address id:address-plot]</div>
+<div class="col-two"><label class="field-name">Google Location</label>[text google-location]</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Major nearby landmark</label>[text major-nearby-landmark]</div>
+<div class="col-two"><label class="field-name">Property photos</label>[file property-photos]</div>
+</div>
+
+<div class="form-row">
+<h5>BUILT-UP<h5>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Address</label>[textarea built-up-address id:built-address]</div>
+<div class="col-two"><label class="field-name">Size of property</label>[text built-up-size-of-property]</div>
+</div>
+
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Ground floor area</label>[text built-up-ground-floor-area]</div>
+<div class="col-two"><label class="field-name">1st floor area</label>[text built-up-first-floor-area]</div>
+</div>
+
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Google Location</label>[text built-up-ground-location]</div>
+<div class="col-two"><label class="field-name">Major nearby landmark</label>[text built-up-major-nearby-landmark]</div>
+</div>
+
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Commercial Per Sq ft</label>[text commercial]</div>
+<div class="col-two"><label class="field-name">Service roads</label>[radio service-roads use_label_element default:1 "Yes" "No"]</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Property Type</label>[select property-type id:property-type "Residential" "1" "2"]</div>
+<div class="col-two"><label class="field-name">Catchment</label>[select catchment id:catchment "Residential" "1" "2"]</div>
+</div>
+
+<div class="form-row top">
+<div class="col-one"><label class="field-name">Major Landmark</label>[text major-landmark]</div>
+<div class="col-two"><label class="field-name">Commercial Projects Done</label>[text commercialprojectsdone]</div>
+</div>
+
+<div class="form-row">
+<div classs="upload-property-pic">
+<label class="field-name">Upload photo of the property</label>[file property-photo-one]
+[file property-photo-two]
+[file property-photo-three]
+</div>
+
+</div>
+
+<div class="buttons-group">
+ <div class="button">[submit "Submit"]</div>   <input type="reset" value="RESET"  />
+</div>
+</div>

@@ -1,0 +1,283 @@
+<div class="container">
+  <div class="row">
+    <div class="col">
+      [radio whoareyou use_label_element default:1 "Developer" "Landlord"]
+    </div>
+  </div>
+</div>
+<hr>
+<div class="container top">
+  <div class="row">
+    <div class="columns full">
+      <div class="field"><label for="" class="contact-title">CONTACT DETAILS</label>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns one-half">
+      <div class="field required"><label for="" class="label-column">Name<em>*</em></label><span class="field-column space">[text* name]</span>
+      </div>
+    </div>
+    <div class="columns one-half">
+      <div class="field email required"><label for="" class="label-column">Email Address<em>*</em></label><span class="field-column space">[email* email]</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns one-half">
+      <div class="field tel"><label for="" class="label-column">Telephone</label><span class="field-column">[tel telephone]</span>
+      </div>
+    </div>
+    <div class="columns one-half">
+      <div class="field tel required"><label for="" class="label-column">Mobile<em>*</em></label><span class="field-column">[tel* mobile]</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container border-bottom">
+  <div class="row">
+    <div class="columns full">
+      <div class="field textarea"><label for="" class="label-column">Address</label><span class="field-address">[textarea address 89x5]</span>
+      </div>
+    </div>
+  </div>
+</div>
+<hr>
+<div class="container">
+  <div class="row">
+    <div class="columns full">
+      <div class="field"><label for="" class="contact-title">PROPERTY BEING OFFERED</label>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns full">
+      <div class="field"><label for="" class="plot-title">PLOT</label>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns one-half">
+      <div class="field text"><label for="" class="label-column">Plot size</label><span class="field-column">[text plotsize]</span>
+      </div>
+    </div>
+    <div class="columns one-half">
+      <div class="field text"><label for="" class="label-column">Dimensions</label><span class="field-column">[text dimensions]</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns one-half">
+      <div class="field text"><label for="" class="label-column">Frontage</label><span class="field-column">[text frontage]</span>
+      </div>
+    </div>
+    <div class="columns one-half">
+      <div class="field text"><label for="" class="label-column">Width of the road in the front</label><span class="field-column">[text width-road]</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns one-half">
+      <div class="field text"><label for="" class="label-column">Width of the side roads</label><span class="field-column">[text width-road]</span>
+        <p class="info-tip"></p>
+      </div>
+    </div>
+    <div class="columns one-half">
+      <div class="field text"><label for="" class="label-column">Floor Plate (s.q.feet)Carpet</label><span class="field-column">[text floor-plate]</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns one-half">
+      <div class="field textarea"><label for="" class="label-column">Address</label><span class="field-column">[textarea address 25x5]</span>
+      </div>
+    </div>
+    <div class="columns one-half">
+      <div class="container">
+        <div class="row">
+          <div class="columns full">
+            <div class="field text top"><label for="" class="label-column">Google location</label><span class="field-column">[text google-location]</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns full">
+            <div class="field text top"><label for="" class="label-column">Major nearby landmark</label><span class="field-column">[text major-nearby-landmark]</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns full">
+      <div class="field file"><label for="">Property photos</label>[file propertyphotos]
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns full">
+      <div class="field"><label for="" class="build-title">BUILD-UP</label>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="columns full">
+      <div class="container">
+        <div class="row">
+          <div class="columns one-half">
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field textarea"><label for="" class="label-column">Address</label><span class="field-column">[textarea address 50x5]</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="columns one-half">
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field text"><label for="" class="label-column">Size of property</label><span class="field-column">[text size-of-property]</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field text"><label for="" class="label-column">Frontage</label><span class="field-column">[text frontage]</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns one-half">
+            <div class="field text"><label for="" class="label-column">Ground floor area</label><span class="field-column">[text ground-floor-area]</span>
+            </div>
+          </div>
+          <div class="columns one-half">
+            <div class="field text"><label for="" class="label-column">1st floor area</label><span class="field-column">[text floor-area]</span>
+              <p class="info-tip"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns one-half">
+            <div class="field text"><label for="" class="label-column">Google Location</label><span class="field-column">[text google-location]</span>
+            </div>
+          </div>
+          <div class="columns one-half">
+            <div class="field text"><label for="" class="label-column">Major nearby landmark</label><span class="field-column">[text major-nearby-landmark]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns one-half">
+            <div class="field file"><label for="" class="label-column">Property photos</label><span class="field-column">[file propertyphotos]</span>
+            </div>
+          </div>
+          <div class="columns one-half">
+            <div class="field radio"><label for="" class="label-column">Service Roads</label><span class="field-column">[radio service-roads use_label_element default:1 "Yes" "No"]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns one-half">
+            <div class="field select"><label for="" class="label-column">Property Type</label><span class="field-column">[select propertytype "Residential" "1" "2"]</span>
+            </div>
+          </div>
+          <div class="columns one-half">
+            <div class="field select"><label for="" class="label-column">Catchment</label><span class="field-column">[select catchment "Residential" "1" "2"]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns one-half">
+            <div class="field text"><label for="" class="label-column">Major Landmark</label><span class="field-column">[text major-landmark]</span>
+            </div>
+          </div>
+          <div class="columns one-half">
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field text"><label for="" class="label-column">Commercial projects done</label><span class="field-column">[text Commercialprojectsdone]</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field file"><label for="">Upload photo of the property</label>[file upload-photo-property]
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field file"><label for=""></label>[file upload-photo-one]
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="container">
+              <div class="row">
+                <div class="columns full">
+                  <div class="field file"><label for=""></label>[file upload-photo-two]
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="columns one-third">
+            <div class="field"><label for=""></label>[submit "Submit"]
+            </div>
+          </div>
+          <div class="columns one-third">
+            <div class="field"><label for=""></label>[submit "RESET"]
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

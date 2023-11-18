@@ -1,0 +1,10 @@
+https://github.com/vilasvarghese/docker-k8s/blob/master/src/main/java/com/hsbg/hello/HelloServlet.java
+
+pROMETHEUS INSTALL
+-----------------------
+https://lightsail.aws.amazon.com/ls/docs/en_us/articles/amazon-lightsail-install-prometheus
+
+-----------------------------------------
+gRAFANA iNSTALL
+--------------------------
+https://medium.com/all-things-devops/how-to-install-grafana-on-aws-ec2-cefc01d5ff08

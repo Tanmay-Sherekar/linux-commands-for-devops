@@ -1,0 +1,16 @@
+/*Menu Page*/
+.product-image-inner{padding:10px !important;}
+
+.product-inner.centered-box{height:70vh !important;}
+
+.story-heading{color:#FFAA22 !important;}
+
+.wonderplugintabs-header-title{font-size:14px !important;font-weight:bold !important;color:#000 !important;font-family:speedee !important;}
+.wonderplugintabs-header-caption{background-color:#FFBBA22 !important;}
+
+/*Media Query Menu Page*/
+@media(min-width:768px) and (max-width:1024px){
+	.product-inner.centered-box{height:50vh !important;}
+}
+.posted_in a{color:#000 !important;}
+.posted_in a:hover{color:#cf2e2e !important;}

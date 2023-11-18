@@ -1,0 +1,233 @@
+add_action('init', 'reports_info_custom_post_type');
+
+//custom metabox
+//function cmb_add_meta_box(){
+	//add_meta_box('custom_post_metabox','Upload PDF File','cmb_display_meta_box','reports','normal','high');
+//}
+
+//add_action('add_meta_boxes','cmb_add_meta_box');
+
+// function cmb_display_meta_box(){
+// 	//echo '<input type="file" name="pdffile" id="pdffile">';
+
+// 	wp_nonce_field(plugin_basename(__FILE__), 'cmb_display_meta_box_nonce');
+//     $file = get_post_meta(get_the_ID(), 'cmb_display_meta_box', true); 
+//    //if($file['url']):
+//          //$html .= 'Current file attached <a href="'.$file['url'].'" target="_blank">Preview file</a>'; 
+//      //endif;
+
+
+// 	$html = '<input id="post_media" type="file" name="post_media" value="" size="25" />';
+		
+// 		$html .= '<p class="description">';
+// 		$html .= get_post_meta( $post->ID, 'umb_file', true );
+// 		$html .= '</p><!-- /.description -->';
+		
+// 		 echo $html; 
+// }
+// add_action('add_meta_boxes','cmb_display_meta_box');
+
+function wp_custom_attachment() {
+	add_meta_box('custom_post_metabox','Upload PDF File','wp_custom_attachment','reports','normal','high');
+	wp_nonce_field( plugin_basename(__FILE__), 'wp_custom_attachment_nonce' );
+	$html = '<p class="description">Upload your PDF here.</p>';
+	$html .= '<input id="wp_custom_attachment" name="wp_custom_attachment" size="25" type="file" value="" />';
+
+	$filearray = get_post_meta( get_the_ID(), 'wp_custom_attachment', true );
+	$this_file = $filearray['url'];
+	
+	if ( $this_file != '' ) { 
+	     $html .= '<div><p>Current file: ' . $this_file . '</p></div>'; 
+	}
+	echo $html; 
+}
+add_action('add_meta_boxes','wp_custom_attachment');
+
+// function save_pdfcustom_meta_data($id) {
+// 	/* --- security verification --- */
+//    if(!wp_verify_nonce($_POST['cmb_display_meta_box_nonce'], plugin_basename(__FILE__))) {
+// 	 return $id;
+//    } // end if
+//    if(defined('DOING_AUTOSAVE') && DOING_AUTOSAVE) {
+// 	 return $id;
+//    } // end if
+// 	if('post' == $_POST['reports']) {
+// 	 if(!current_user_can('edit_post', $id)) {
+// 	   return $id;
+// 	 } // end if
+//    } else {
+// 	   if(!current_user_can('edit_post', $id)) {
+// 		   return $id;
+// 	   } // end if
+//    }
+  /* - end security verification - */
+
+/**
+ * Save custom attachment metabox info.
+ */
+function save_custom_meta_data( $id ) {
+	if ( ! empty( $_FILES['wp_custom_attachment']['name'] ) ) {
+		$supported_types = array( 'application/pdf' );
+		$arr_file_type = wp_check_filetype( basename( $_FILES['wp_custom_attachment']['name'] ) );
+		$uploaded_type = $arr_file_type['type'];
+
+		if ( in_array( $uploaded_type, $supported_types ) ) {
+			$upload = wp_upload_bits($_FILES['wp_custom_attachment']['name'], null, file_get_contents($_FILES['wp_custom_attachment']['tmp_name']));
+			if ( isset( $upload['error'] ) && $upload['error'] != 0 ) {
+				wp_die( 'There was an error uploading your file. The error is: ' . $upload['error'] );
+			} else {
+				add_post_meta( $id, 'wp_custom_attachment', $upload );
+				update_post_meta( $id, 'wp_custom_attachment', $upload );
+			}
+		}
+		else {
+			wp_die( "The file type that you've uploaded is not a PDF." );
+		}
+	}
+}
+add_action( 'save_post', 'save_custom_meta_data' );
+
+
+// Make sure the file array isn't empty
+   if(!empty($_FILES['wp_custom_attachment']['name'])) {
+		
+	   // Setup the array of supported file types. In this case, it's just PDF.
+	   $supported_types = array('application/pdf');
+		
+	   // Get the file type of the upload
+	   $arr_file_type = wp_check_filetype(basename($_FILES['wp_custom_attachment']['name']));
+	   $uploaded_type = $arr_file_type['type'];
+	   
+	   // Check if the type is supported. If not, throw an error.
+	   if(in_array($uploaded_type, $supported_types)) {
+
+		   // Use the WordPress API to upload the file
+		   $upload = wp_upload_bits($_FILES['wp_custom_attachment']['name'], null, file_get_contents($_FILES['wp_custom_attachment']['tmp_name']));
+	
+		   if(isset($upload['error']) && $upload['error'] != 0) {
+			   wp_die('There was an error uploading your file. The error is: ' . $upload['error']);
+		   } else {
+			   add_post_meta($id, 'wp_custom_attachment', $upload);
+			   update_post_meta($id, 'wp_custom_attachment', $upload);     
+		   } // end if/else
+
+	   } else {
+		   wp_die("The file type that you've uploaded is not a PDF.");
+	   } // end if/else
+		
+   } // end if
+
+
+//add_action('save_post', 'save_pdfcustom_meta_data');
+
+function update_edit_form() {
+   echo ' enctype="multipart/form-data"';
+} // end update_edit_form
+add_action('post_edit_form_tag', 'update_edit_form');
+
+
+
+/*Selectbox year*/
+// function select_register_metabox(){
+// 	add_meta_box('selectmeta','Year','select_metabox_display','reports','normal','high');
+// }
+// add_action('add_meta_boxes','select_register_metabox');
+// function select_metabox_display(){
+// 	include plugin_dir_path(__FILE__) . 'year.php';
+// }
+
+// /*Save Selectbox data*/
+// function select_save(){
+// 	if(defined('DOING_AUTOSAVE') && DOING_AUTOSAVE ){
+// 		return;
+// 	}
+
+// 	if(!current_user_can('edit_post',$post_id)){
+// 		return;
+// 	}
+
+// 	if(!isset($_POST['year'] ) ){
+// 		return;
+// 	}
+// 	// if($parent_id = wp_is_post_revision($post_id)){
+// 	// 	$post_id = $parent_id;
+// 	// }
+// 	// $field_list = ['year'];
+// }
+// add_action('save_post','select_save');
+
+/*File upload*/
+function file_register_metabox(){
+	add_meta_box('filemeta','File','file_metabox_display','reports','normal','high');
+}
+add_action('add_meta_boxes','file_register_metabox');
+
+function file_metabox_display(){
+	include plugin_dir_path(__FILE__) . 'file.php';
+}
+
+
+/*Quarters Dropdown*/
+
+function quarter_register_metabox(){
+	add_meta_box('quartermeta','Quarters','quarter_metabox_display','reports','normal','high');
+}
+add_action('add_meta_boxes','quarter_register_metabox');
+
+function quarter_metabox_display(){
+	include plugin_dir_path(__FILE__) . 'quarter.php';
+}
+add_action('add_meta_boxes','quarter_metabox_display');
+
+/*save metabox file value*/
+
+function customplugin_save_move_metabox_values($post_id){
+	if(isset($_POST['wp_custom_attachment'])) {
+		update_post_meta($_post_id,'wp_custom_attachment',esc_url_raw($_POST['wp_custom_attachment']));
+	}
+}
+add_action('save_post','customplugin_save_move_metabox_values');
+
+
+//Year metabox
+  add_action( 'add_meta_boxes', 'so_custom_meta_box' );
+
+function so_custom_meta_box($post){
+    add_meta_box('so_meta_box', 'Year', 'custom_element_grid_class_meta_box', $post->post_type, 'normal' , 'high');
+}
+
+add_action('save_post', 'so_save_metabox');
+
+function so_save_metabox(){ 
+    global $post;
+    if(isset($_POST["custom_element_grid_class"])){
+         //UPDATE: 
+        $meta_element_class = $_POST['custom_element_grid_class'];
+        //END OF UPDATE
+
+        update_post_meta($post->ID, 'Year', $meta_element_class);
+        //print_r($_POST);
+    }
+}
+
+function custom_element_grid_class_meta_box($post){
+    $meta_element_class = get_post_meta($post->ID, 'custom_element_grid_class_meta_box', true); //true ensures you get just one value instead of an array
+    ?>   
+    <label>Year</label>
+
+    <select name="custom_element_grid_class" id="custom_element_grid_class">
+      <option value="2023" <?php selected( $meta_element_class, '2023' ); ?>>2023</option>
+      <option value="2024" <?php selected( $meta_element_class, '2024' ); ?>>2024</option>
+    </select>
+    <?php
+}
+
+//quarters metabox
+
+add_action( 'add_meta_boxes', 'quarter_custom_meta_box' );
+
+function quarter_custom_meta_box($post){
+    add_meta_box('quarter_meta_box', 'Quarter', 'custom_element_grid_class_meta_box', $post->post_type, 'normal' , 'high');
+}
+
+add_action('save_post', 'so_save_metabox');

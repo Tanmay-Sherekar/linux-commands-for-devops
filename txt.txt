@@ -1,0 +1,36 @@
+<label class="flex-label"> Child Name
+    <span class="field">[text* your-name autocomplete:name]</span></label>
+
+<label class="flex-label"> Birth Date
+<span class="field"> [date* Birth-date autocomplete:birth-date]</span></label>
+
+<label class="flex-label"> Celebration Date
+<span class="field">[date* Celebration-date autocomplete:celebration-date]</span></label>
+
+<label class="flex-label"> State
+<span class="field">[select menu-48 "Maharashtra" "Gujrat" "Karnataka"]</span></label>
+
+<label class="flex-label"> City
+<span class="field">
+[group maha][select menu-15 "Pune" "Satara" "Sangli"][/group]
+[group guj][select menu-506 "Surat" "Bharut" "Navsari"][/group]
+[group karn][select menu-493 "Mysuru" "Manglore"][/group]
+</span></label>
+
+<label class="flex-label"> Restaurant 
+<span class="field">[group punerest][select menu-807 "Restaurant-one" "Restaurant-two" "Restaurant-three"][/group]
+[group group-135][select satararest "Restaurant-4" "Restaurant-5" "Restaurant-6"][/group]
+[group group-376][select sanglirest "Restaurant-7" "Restaurant-8" "Restaurant-9"][/group]
+</span>
+</label>
+
+<label class="flex-label"> Email Id
+    <span class="field">[email* email-id autocomplete:email] </span></label>
+
+<label class="flex-label"> Mobile No.
+<span class="field">[tel* Mobile-no autocomplete:email]</span>
+</label>
+
+[acceptance acceptance-337 optional] I have read the Private Policy document [/acceptance]
+<span class="sbmt-btn">
+[submit "Book Now"]</span>

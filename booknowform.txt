@@ -1,0 +1,29 @@
+<label class="flex-label"> Child Name
+    <span class="field">[text* your-name autocomplete:name]</span></label>
+
+<label class="flex-label"> Birth Date
+<span class="field"> [date* Birth-date autocomplete:birth-date]</span></label>
+
+<label class="flex-label"> Celebration Date
+<span class="field">[date* Celebration-date autocomplete:celebration-date]</span></label>
+
+<label class="flex-label"> State
+<span class="field">[text* state autocomplete:State]</span></label>
+
+<label class="flex-label"> City
+<span class="field">[text* City autocomplete:City]</span></label>
+
+<label class="flex-label"> Restaurant 
+<span class="field">[select Restaurant "Select" "Chandigarh Aroma" "Chandigarh2 Sector - 35" "Delhi CBD Cross River Mall" "Delhi Eros Jungpura" "Delhi Naraina" "Delhi Unitech Rohini" "HR Faridabad Crown Plaza" "HR Gurgaon Iris Tech Park" " HR Gurugram Global Foyer" "HR Panchkula Sec-11" "HR YAMUNANAGAR" "JK Jammu" "MP Gwalior" "Punjab Bhatinda DT" "Punjab Jalandhar Axis" "Punjab Jalandhar Lajpat Nagar DT" "Punjab Ludhiana Alamgir DT" "Punjab Patiala" "Punjab Zirakpur Paras Down Town Mall" "RJ Jaipur Crystal Palm" "RJ Jodhpur Ansal Plaza" "RJ Udaipur" "UK Haridwar Pentagon Mall" "UP Aligarh" "UP Ghaziabad East Delhi MAll" "UP Ghaziabad RDC" "UP Kanpur Rave Mall" "UP Meerut PVS Mall" "UP Noida Sector 18" "UP Varanasi JHV Mall" "WB Durgapur Junction Mall" "WB Kolkata City Center"]</span>
+</label>
+
+<label class="flex-label"> Email Id
+    <span class="field">[email* email-id autocomplete:email] </span></label>
+
+<label class="flex-label"> Mobile No.
+<span class="field">[tel* Mobile-no autocomplete:email]</span>
+</label>
+
+[acceptance acceptance-337 optional] I have read the Private Policy document [/acceptance]
+<span class="sbmt-btn">
+[submit "Book Now"]</span>

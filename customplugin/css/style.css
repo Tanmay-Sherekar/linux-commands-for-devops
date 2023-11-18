@@ -1,0 +1,9 @@
+.tabs{
+list-style-type:none;
+display:flex;
+align-items:center;
+justify-content:space-evenly;
+}
+
+
+

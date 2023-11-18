@@ -1,0 +1,22 @@
+What is terraform?
+Terraform is an open source infrastructure as a code software tool created by HashiCorp.
+-------------------------------------------------------------------------------------------------------------------------
+
+Infrastructure as a code:
+
+Infrastructure as a code manages and provisions computer data centres through machine-readable definition files,rather than physical hardware configuration or interactive tools.
+---------------------------------------------------------------------------------------------------------------------------
+
+Important Commands of Terraform:-
+
+1) Terraform version: This shows the current version of Terraform that is installed on the system
+2) Terraform init: Initializes a working directory containing terraform configuration files.
+3) Terraform plan: Creates an execution plan. It reads the current state of any pre-existing remote objects to make sure that the terraform state is up-to-date.
+4) Terraform fmt: format with proper indentation.
+5) Terraform validate: checks whether a configuration is syntactically valid and internally consistent.
+6) Terraform apply: Executes the actions proposed in a terraform plan.
+7) Terraform destroy: Destroys all remote objects managed by a particular terraform configuration.
+-----------------------------------------------------------------------------------------------------------------------------
+Benefits of Terraform:
+
+1) Portability 2) Ease of full stack deployment 3) Easy Collaboration 4) Flexibility

@@ -1,0 +1,41 @@
+Subject:- Request for the require files/documents
+Dear Client Name,
+
+My name is , I am from ---companyname---
+
+Following required details we need from you
+
+1) Your Email Id for getting notification to you from the book now form present into the birthday page which we have created.
+2  Content for creation of other remaining pages present in the mcdonalds india project
+ 	-Such as images for mobile ,tablet,laptop resolution and which font to be used for designing the page content
+
+Thanks
+
+Regards,
+Your name
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[7:34 PM] Rupashri G
+    Hi Manish,
+
+Please find birthday page developed at -......
+
+We will look forward to understand your review comments. Also we will need few more inputs from your side:
+
+
+	
+Subdomain to deploy wordpress and this birthday page
+	
+From email id to be used in configuration on your server
+	
+Please share further design assets to work on other pages of website.
+
+I look forward to hearing from you.
+
+Thank you.
+Best Refards,
+Anusya
+
+​[7:35 PM] Rupashri G
+    provide birthday page url in above email
+<https://teams.microsoft.com/l/message/19:Zy5Pc_uTWlkjrW9Jf6RUZYB87dAo0w__bgQ1JFVFv3s1@thread.tacv2/1690812293376?tenantId=ef565921-0c03-4b6c-9d0f-79d7f9cf3c0a&amp;groupId=9e65e785-0303-4cfb-a26b-16d52f748316&amp;parentMessageId=1690811680976&amp;teamName=Mcd Website Development&amp;channelName=General&amp;createdTime=1690812293376&amp;allowXTenantAccess=false>
